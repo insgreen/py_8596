@@ -11,5 +11,5 @@ price = 1500 + duration * 700 + stops * -400 + (60 - days_left) * 35 + rng.norma
 
 x = np.column_stack([duration, stops, days_left])
 model = RandomForestRegressor(n_estimators=50, random_state=42).fit(x, price)
-joblib.dump(model, "model.joblib")
+joblib.dump(model, "model_8596.joblib")
 print("Model trained and saved as model.joblib")
